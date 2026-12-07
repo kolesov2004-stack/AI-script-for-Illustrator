@@ -4,6 +4,12 @@ Organic Random Deform is an ExtendScript (JSX) tool that transforms rigid geomet
 
 Unlike standard Illustrator Warp effects, the script directly modifies anchor points and Bézier handles using a continuous mathematical displacement field. All resulting paths remain fully editable.
 
+
+
+https://github.com/user-attachments/assets/5c730d89-10e8-49b4-9615-c77d0571d7c1
+
+
+
 ## Features
 
 - Smooth, randomized deformation of vector paths.
